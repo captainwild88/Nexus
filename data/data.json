@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-11-28T02:26:21.320Z",
+  "syncedAt": "2026-11-29T00:58:58.614Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-11-29",
+        "topic": "Week 1 recap quiz (yes/no)\n1. An LLM works by predicting the next word that fits, based on patterns it has read. Yes or no?\n2. A vague prompt usually gets a sharper answer than a clear brief. Yes or no?\n3. Role + Task + Audience + Constraints is a good shape for a prompt. Yes or no?\n4. A context window is how much the AI can keep in mind at once, and in a long chat early details can drop off. Yes or no?\n5. If an AI sounds confident, you can trust a stat or quote without checking it. Yes or no?\nReply with five yes/no answers and I'll score it.",
+        "bigIdea": "",
+        "useCase": "",
+        "proTip": ""
+      },
       {
         "date": "2026-11-28",
         "topic": "Hallucinations",
