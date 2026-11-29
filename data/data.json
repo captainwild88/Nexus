@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-11-29T00:58:58.614Z",
+  "syncedAt": "2026-11-29T23:36:49.441Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-11-30",
+        "topic": "Show it an example (few-shot prompting)",
+        "bigIdea": "Instead of describing what you want, you show it one or two samples first. It's like handing a new packer a finished pallet and saying \"make them like that\" instead of explaining the rules for ten minutes. The AI copies the pattern it sees, so the result matches your style much more closely.",
+        "useCase": "You paste two of your best IdenGap posts and say: \"Here are two posts in my voice. Write a third on starting small, same length, same tone.\" You get something that sounds like you, not like a generic AI.",
+        "proTip": "Use 2 or 3 good examples, not 10. Label them \"Example 1\", \"Example 2\", then say what's new. If the output drifts, swap in a better example instead of adding more rules."
+      },
       {
         "date": "2026-11-29",
         "topic": "Week 1 recap quiz (yes/no)\n1. An LLM works by predicting the next word that fits, based on patterns it has read. Yes or no?\n2. A vague prompt usually gets a sharper answer than a clear brief. Yes or no?\n3. Role + Task + Audience + Constraints is a good shape for a prompt. Yes or no?\n4. A context window is how much the AI can keep in mind at once, and in a long chat early details can drop off. Yes or no?\n5. If an AI sounds confident, you can trust a stat or quote without checking it. Yes or no?\nReply with five yes/no answers and I'll score it.",
