@@ -285,6 +285,7 @@ async function goalsApi(path, options = {}) {
       "X-Nexus-Passcode": localStorage.getItem(PASSCODE_KEY) || "",
     },
     body: options.body ? JSON.stringify(options.body) : undefined,
+    cache: "no-store",
   });
   let data = null;
   try {
@@ -682,21 +683,116 @@ async function startGoals() {
   }
 }
 
-function taskList(items, emptyText) {
+function taskList(items, emptyText, interactive) {
   if (!items.length) return h("p", { class: "empty", text: emptyText });
   const list = h("ul", { class: "task-list" });
   for (const item of items) {
+    const done = Boolean(item.checked);
+    if (!interactive) {
+      list.append(
+        h("li", { class: done ? "task is-done" : "task" }, [
+          h("span", { class: done ? "box on" : "box", "aria-hidden": "true" }),
+          h("span", { class: "text" }, [
+            h("span", { class: "sr-only", text: done ? "Done. " : "Not done. " }),
+            item.text || "",
+          ]),
+        ]),
+      );
+      continue;
+    }
     list.append(
-      h("li", { class: item.checked ? "task is-done" : "task" }, [
-        h("span", { class: item.checked ? "box on" : "box", "aria-hidden": "true" }),
-        h("span", { class: "text" }, [
-          h("span", { class: "sr-only", text: item.checked ? "Done. " : "Not done. " }),
-          item.text || "",
+      h("li", { class: done ? "task is-done" : "task", "data-id": item.id }, [
+        h("label", { class: "checkline" }, [
+          h("input", {
+            type: "checkbox",
+            checked: done,
+            "aria-label": done ? `Mark not done: ${item.text}` : `Mark done: ${item.text}`,
+          }),
+          h("span", { class: "box", "aria-hidden": "true" }),
+          h("span", { class: "text", text: item.text || "" }),
         ]),
       ]),
     );
   }
   return list;
+}
+
+let board = null;
+const todoSaves = new Set();
+
+function listsInteractive() {
+  return Boolean(board && board.source === "notion" && board.notionConnected !== false && !board.todos?.error);
+}
+
+function withTodoChecked(data, id, checked) {
+  const todo = Array.isArray(data?.todos?.todo) ? data.todos.todo : [];
+  const done = Array.isArray(data?.todos?.done) ? data.todos.done : [];
+  const item = [...todo, ...done].find((entry) => entry.id === id);
+  if (!item) return null;
+  const nextItem = { ...item, checked };
+  const open = todo.filter((entry) => entry.id !== id);
+  const closed = done.filter((entry) => entry.id !== id);
+  if (checked) closed.unshift(nextItem);
+  else open.unshift(nextItem);
+  return { ...data, todos: { ...data.todos, todo: open, done: closed } };
+}
+
+async function refreshLiveBoard() {
+  try {
+    const result = await goalsApi("/lists?fresh=1");
+    if (!result.ok || !result.data?.todos || !result.data?.learning || result.data.todos.error) return false;
+    renderNotion({
+      source: "notion",
+      notionConnected: true,
+      live: true,
+      syncedAt: result.data.syncedAt || new Date().toISOString(),
+      todos: result.data.todos,
+      learning: result.data.learning,
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function toggleTodo(id, checked) {
+  if (!listsInteractive()) return;
+  if (!remoteEnabled() || !localStorage.getItem(PASSCODE_KEY)) {
+    renderNotion(board);
+    toast("Enter your passcode to update Notion.");
+    return;
+  }
+  if (todoSaves.has(id)) {
+    renderNotion(board);
+    return;
+  }
+  const next = withTodoChecked(board, id, checked);
+  if (!next) {
+    renderNotion(board);
+    return;
+  }
+  const snapshot = board;
+  board = next;
+  renderNotion(board);
+  todoSaves.add(id);
+  try {
+    const result = await goalsApi(`/lists/todos/${id}`, { method: "POST", body: { checked } });
+    if (!result.ok) throw new Error(failureMessage(result, "Could not update that to-do. It has been put back."));
+    await refreshLiveBoard();
+  } catch (error) {
+    board = snapshot;
+    renderNotion(board);
+    toast(error.message || "Could not update that to-do. It has been put back.");
+  } finally {
+    todoSaves.delete(id);
+  }
+}
+
+function bindTodos() {
+  document.querySelector("#ongoing-mount").addEventListener("change", (event) => {
+    const row = event.target.closest("[data-id]");
+    if (event.target.matches('input[type="checkbox"]') && row) toggleTodo(row.dataset.id, event.target.checked);
+  });
 }
 
 function formatISODate(iso) {
@@ -768,18 +864,19 @@ function renderOngoing(data) {
   }
   const todo = Array.isArray(section.todo) ? section.todo : [];
   const done = Array.isArray(section.done) ? section.done : [];
-  const column = (title, items, emptyText) =>
+  const column = (title, items, emptyText, interactive) =>
     h("div", { class: "column" }, [
       h("div", { class: "column-head" }, [
         h("h3", { text: title }),
         h("span", { class: "count", text: String(items.length) }),
       ]),
-      taskList(items, emptyText),
+      taskList(items, emptyText, interactive),
     ]);
+  const interactive = listsInteractive();
   mount.replaceChildren(
     h("div", { class: "split" }, [
-      column("To do", todo, "Nothing waiting here."),
-      column("Done", done, "Nothing finished yet."),
+      column("To do", todo, "Nothing waiting here.", interactive),
+      column("Done", done, "Nothing finished yet.", interactive),
     ]),
   );
 }
@@ -847,9 +944,10 @@ function applySource(data) {
 }
 
 function renderNotion(data) {
-  applySource(data || {});
-  renderOngoing(data || {});
-  renderLearning(data || {});
+  board = data || {};
+  applySource(board);
+  renderOngoing(board);
+  renderLearning(board);
 }
 
 async function loadSavedCopy() {
@@ -904,5 +1002,6 @@ async function loadNotion({ fresh = false } = {}) {
 startClock();
 startParticles();
 bindGoals();
+bindTodos();
 startGoals();
 loadNotion();

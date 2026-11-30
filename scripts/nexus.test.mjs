@@ -387,6 +387,9 @@ test("pages assets stay relative for any repository-name case", async () => {
   const config = await readFile(path.join(root, "js", "config.js"), "utf8");
   assert.match(config, /export const workerUrl = "https:\/\/nexus-goals\.[a-z0-9-]+\.workers\.dev"/);
   assert.match(js, /\/lists/);
+  assert.match(js, /\/lists\/todos\//);
+  assert.match(js, /type: "checkbox"/);
+  assert.match(js, /Could not update that to-do/);
   assert.match(js, /Synced live/);
   assert.doesNotMatch(`${html}\n${css}\n${js}`, /github\.io\/nexus/i);
   const readme = await readFile(path.join(root, "README.md"), "utf8");

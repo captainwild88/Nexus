@@ -237,7 +237,7 @@ test("lists need the passcode and reuse the lesson parser", async () => {
 
     const response = await handle(request("/lists"), env);
     assert.equal(response.status, 200);
-    assert.equal(response.headers.get("Cache-Control"), "private, max-age=60");
+    assert.equal(response.headers.get("Cache-Control"), "no-store");
     const body = await response.json();
     assert.deepEqual(body.todos.todo.map((item) => item.text), ["Rake leaves"]);
     assert.equal(body.learning.lessons[0].topic, "What an LLM actually is");
@@ -253,6 +253,97 @@ test("lists need the passcode and reuse the lesson parser", async () => {
     const fresh = await handle(request("/lists?fresh=1"), env);
     assert.equal(fresh.status, 200);
     assert.ok(mock.calls.length > callsAfterFirst);
+  } finally {
+    mock.restore();
+    clearListsCache();
+  }
+});
+
+test("ticking a to-do updates that Notion block and drops the lists cache", async () => {
+  clearListsCache();
+  const todoId = "422bc823-fc97-8148-b5a0-d8654f47912c";
+  const dailyPage = "420bc823-fc97-8157-bd78-c1a175e4ab8c";
+  const todosPage = "422bc823-fc97-813d-bfb2-cfb693d9102c";
+  const leaf = {
+    id: todoId,
+    type: "to_do",
+    parent: { type: "block_id", block_id: "422bc823-fc97-81aa-aaaa-aaaaaaaaaaaa" },
+    to_do: {
+      checked: false,
+      rich_text: [{ type: "text", plain_text: "Rake leaves", text: { content: "Rake leaves" } }],
+    },
+  };
+  const column = {
+    id: "422bc823-fc97-81aa-aaaa-aaaaaaaaaaaa",
+    type: "column",
+    parent: { type: "page_id", page_id: todosPage },
+  };
+  let mode = "todo";
+  const mock = installFetch((call) => {
+    if (call.method === "PATCH") {
+      return { body: { id: todoId, type: "to_do", to_do: call.body.to_do } };
+    }
+    if (call.url.includes(`/blocks/${todoId}`) && mode === "daily") {
+      return {
+        body: {
+          ...leaf,
+          parent: { type: "page_id", page_id: dailyPage },
+        },
+      };
+    }
+    if (call.url.includes(`/blocks/${todoId}`) && mode === "paragraph") {
+      return {
+        body: {
+          id: todoId,
+          type: "paragraph",
+          parent: { type: "page_id", page_id: todosPage },
+          paragraph: { rich_text: [{ type: "text", plain_text: "[ ] Sweep the path", text: { content: "[ ] Sweep the path" } }] },
+        },
+      };
+    }
+    if (call.url.includes(`/blocks/${todoId}`)) return { body: leaf };
+    if (call.url.includes("/blocks/422bc823-fc97-81aa-aaaa-aaaaaaaaaaaa")) return { body: column };
+    if (String(call.url).includes("/children")) return blockList([]);
+    return { status: 404, body: { message: "missing" } };
+  });
+  try {
+    const denied = await handle(request(`/lists/todos/${todoId}`, { method: "POST", passcode: "", body: { checked: true } }), env);
+    assert.equal(denied.status, 401);
+    assert.equal(mock.calls.length, 0);
+
+    const missing = await handle(request(`/lists/todos/${todoId}`, { method: "POST", body: { checked: "yes" } }), env);
+    assert.equal(missing.status, 400);
+    assert.equal(mock.calls.length, 0);
+
+    await handle(request("/lists"), env);
+    const saved = await handle(request(`/lists/todos/${todoId}`, { method: "POST", body: { checked: true } }), env);
+    assert.equal(saved.status, 200);
+    assert.deepEqual(await saved.json(), { id: todoId, checked: true });
+    const patch = mock.calls.find((call) => call.method === "PATCH");
+    assert.match(patch.url, new RegExp(`/blocks/${todoId}$`));
+    assert.equal(patch.body.to_do.checked, true);
+    assert.equal(patch.body.to_do.rich_text[0].text.content, "Rake leaves");
+    assert.equal(patch.authorization, "Bearer secret-token");
+    assert.doesNotMatch(JSON.stringify(patch.body), /secret-token/);
+    assert.ok(!mock.calls.some((call) => call.url.includes(dailyPage)));
+
+    const afterSave = mock.calls.length;
+    const reread = await handle(request("/lists"), env);
+    assert.equal(reread.status, 200);
+    assert.ok(mock.calls.length > afterSave);
+
+    mode = "daily";
+    const beforeDaily = mock.calls.length;
+    const blocked = await handle(request(`/lists/todos/${todoId}`, { method: "POST", body: { checked: true } }), env);
+    assert.equal(blocked.status, 404);
+    assert.match((await blocked.json()).error, /To-Dos page/);
+    assert.equal(mock.calls.slice(beforeDaily).some((call) => call.method === "PATCH"), false);
+
+    mode = "paragraph";
+    const paragraph = await handle(request(`/lists/todos/${todoId}`, { method: "POST", body: { checked: true } }), env);
+    assert.equal(paragraph.status, 200);
+    const paragraphPatch = mock.calls.filter((call) => call.method === "PATCH").at(-1);
+    assert.equal(paragraphPatch.body.paragraph.rich_text[0].text.content, "[x] Sweep the path");
   } finally {
     mock.restore();
     clearListsCache();

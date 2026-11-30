@@ -562,6 +562,13 @@ summary:focus-visible {
   min-width: 0;
 }
 
+.task .checkline {
+  min-height: 44px;
+  align-items: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
 .win {
   align-items: center;
   flex-wrap: wrap;
