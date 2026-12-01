@@ -2,19 +2,19 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-11-29T23:36:49.441Z",
+  "syncedAt": "2026-12-01T08:49:06.785Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
       {
         "id": "422bc823-fc97-8148-b5a0-d8654f47912c",
         "text": "Rake leaves",
-        "checked": false
+        "checked": true
       },
       {
         "id": "422bc823-fc97-811c-a0cc-d777c3b5a563",
         "text": "Clean BBQs",
-        "checked": false
+        "checked": true
       },
       {
         "id": "422bc823-fc97-818d-a963-ee4ad52dca92",
@@ -24,22 +24,22 @@
       {
         "id": "422bc823-fc97-8115-9c7b-f1e7739dcb8a",
         "text": "Sort BBQ rub for the pork",
-        "checked": false
+        "checked": true
       },
       {
         "id": "422bc823-fc97-8126-9cbc-e3da4f63ed9a",
         "text": "Sort flavours for chicken wings/legs",
-        "checked": false
+        "checked": true
       },
       {
         "id": "423bc823-fc97-8196-9df2-fc6e6cd2749c",
         "text": "Whipper snip front and back",
-        "checked": false
+        "checked": true
       },
       {
         "id": "423bc823-fc97-815e-860a-ca2924e53290",
         "text": "Weed and tidy front garden beds",
-        "checked": false
+        "checked": true
       }
     ],
     "done": [],
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-01",
+        "topic": "Think step by step (reasoning prompts)",
+        "bigIdea": "If you ask a hard question and demand an instant answer, the AI can rush and get it wrong. Asking it to work through the steps first is like a picker checking each line of an order before sealing the box. Writing out the steps gives it room to catch mistakes.",
+        "useCase": "You're planning a week of IdenGap posts around school drop-offs and work. Instead of \"plan my week\", say: \"Think step by step. First list my fixed commitments, then the free time slots, then fit 3 posts into them. Show your working.\"",
+        "proTip": "Add \"Show your steps, then give the final answer on its own line.\" You can spot where it went wrong and fix that step, instead of redoing the whole thing."
+      },
       {
         "date": "2026-11-30",
         "topic": "Show it an example (few-shot prompting)",
