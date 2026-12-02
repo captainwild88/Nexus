@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-01T08:49:06.785Z",
+  "syncedAt": "2026-12-02T06:27:30.324Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -19,7 +19,7 @@
       {
         "id": "422bc823-fc97-818d-a963-ee4ad52dca92",
         "text": "Cut branches",
-        "checked": false
+        "checked": true
       },
       {
         "id": "422bc823-fc97-8115-9c7b-f1e7739dcb8a",
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-02",
+        "topic": "Custom instructions (set the rules once)",
+        "bigIdea": "Custom instructions are standing rules the AI reads before every chat, like the induction sheet a new starter gets on day one. You write your preferences once, so you don't repeat them every time. It then starts each chat already knowing your tone, your audience and what to avoid.",
+        "useCase": "You save: \"I'm Brody, building IdenGap, a coaching business for tired dads. Write short plain sentences, name the feeling first, then the action. No emojis, no corporate words.\" Every draft now comes back closer to your voice without extra setup.",
+        "proTip": "Keep it under 10 lines and fix it when the AI keeps making the same mistake. Each time you correct it twice, add that correction as a rule."
+      },
       {
         "date": "2026-12-01",
         "topic": "Think step by step (reasoning prompts)",
