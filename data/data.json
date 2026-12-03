@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-02T06:27:30.324Z",
+  "syncedAt": "2026-12-03T08:35:51.506Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-03",
+        "topic": "Ask for the shape (output formats)",
+        "bigIdea": "If you don't say how you want the answer laid out, the AI picks for you, usually a wall of text. It's like asking a picker to \"send the order\" without saying pallet or carton. Tell it the format and you get something you can use straight away.",
+        "useCase": "Instead of \"give me post ideas\", say: \"Give me 5 IdenGap post ideas as a table with three columns: hook, feeling, small action. One line each.\" You can scan it in ten seconds and pick one.",
+        "proTip": "Name the format and the length: \"bullet list, max 5 bullets\" or \"3 options, under 280 characters each\". If the layout is off, say \"same content, now as a table\" instead of starting over."
+      },
       {
         "date": "2026-12-02",
         "topic": "Custom instructions (set the rules once)",
