@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-04T06:56:34.262Z",
+  "syncedAt": "2026-12-04T22:57:02.436Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-05",
+        "topic": "Give it a role (personas)",
+        "bigIdea": "Telling the AI who to be changes how it answers. It's like asking a new starter to \"act as the shift supervisor\" instead of \"just help out\": same person, but they now think about checks, safety and priorities. A role gives the AI a point of view to work from.",
+        "useCase": "Instead of \"review my IdenGap post\", say: \"You're a tired dad of two scrolling at 9pm. Read this post and tell me where you'd stop reading and why.\" You get honest audience feedback, not polite praise.",
+        "proTip": "Pick a specific role plus what they care about, like \"a sceptical customer who hates hype\". Then ask for one thing to fix, not a full rewrite."
+      },
       {
         "date": "2026-12-04",
         "topic": "Treat the first answer as a draft (iterating)",
