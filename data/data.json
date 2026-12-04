@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-03T08:35:51.506Z",
+  "syncedAt": "2026-12-04T06:56:34.262Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-04",
+        "topic": "Treat the first answer as a draft (iterating)",
+        "bigIdea": "The first reply is rarely the best one. Think of it like a first pick on a busy shift: you check it, fix the errors, then send it. Chatting back with small fixes gets you much closer than starting over with a new prompt.",
+        "useCase": "You get a draft IdenGap post that's too polished. Reply: \"Shorter. Cut the corporate words. Start with the feeling, then give one small action.\" Two quick rounds and it sounds like you.",
+        "proTip": "Give one clear fix per message, like \"shorter\" or \"more like a dad at pick-up\". Then ask, \"What did you change?\" so you learn what works."
+      },
       {
         "date": "2026-12-03",
         "topic": "Ask for the shape (output formats)",
