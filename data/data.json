@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-04T22:57:02.436Z",
+  "syncedAt": "2026-12-06T02:54:59.643Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-06",
+        "topic": "Week 2 recap quiz (yes/no)\n1. Few-shot prompting means showing the AI one or two good examples so it copies your style. Yes or no?\n2. Asking the AI to think step by step gives it room to catch its own mistakes. Yes or no?\n3. Custom instructions are standing rules you write once so you don't repeat them every chat. Yes or no?\n4. If you don't name an output format, the AI will always give you a neat table. Yes or no?\n5. The first answer is usually final, so it's best to start a fresh chat rather than give it small fixes. Yes or no?\nReply with five yes/no answers and I'll score it.",
+        "bigIdea": "",
+        "useCase": "",
+        "proTip": ""
+      },
       {
         "date": "2026-12-05",
         "topic": "Give it a role (personas)",
