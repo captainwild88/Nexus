@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-06T02:54:59.643Z",
+  "syncedAt": "2026-12-07T01:40:10.999Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-07",
+        "topic": "Give it your own notes (RAG basics)",
+        "bigIdea": "The AI only knows what it was trained on, plus what you paste in. RAG means it looks up the right pages from your own documents first, then answers from them. It's like a picker checking the pick sheet before grabbing stock, instead of going from memory.",
+        "useCase": "Paste your IdenGap voice notes or coaching outline into the chat and say: \"Using only the text below, write a 3-line post. If the answer isn't in it, say so.\" You get answers grounded in your words, with far fewer made-up facts.",
+        "proTip": "Always add \"only use the text below, and say if it's missing\". That one line cuts guessing the most."
+      },
       {
         "date": "2026-12-06",
         "topic": "Week 2 recap quiz (yes/no)\n1. Few-shot prompting means showing the AI one or two good examples so it copies your style. Yes or no?\n2. Asking the AI to think step by step gives it room to catch its own mistakes. Yes or no?\n3. Custom instructions are standing rules you write once so you don't repeat them every chat. Yes or no?\n4. If you don't name an output format, the AI will always give you a neat table. Yes or no?\n5. The first answer is usually final, so it's best to start a fresh chat rather than give it small fixes. Yes or no?\nReply with five yes/no answers and I'll score it.",
