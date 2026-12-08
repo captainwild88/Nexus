@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-07T01:40:10.999Z",
+  "syncedAt": "2026-12-08T00:14:48.831Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-08",
+        "topic": "Make it show its source (citations)",
+        "bigIdea": "Yesterday you learned to give the AI your own notes. The next step is to make it point to the exact line it used. It's like a picker who doesn't just say \"it's in bay 4\", they show you the label on the box. If it can't point to a line in your notes, it may be filling the gap from memory.",
+        "useCase": "Paste your IdenGap coaching outline and say: \"Using only the text below, answer this question. After the answer, quote the exact sentence you used. If it isn't in the notes, say you can't find it.\" You can then check the answer against your own words in a second.",
+        "proTip": "Add: \"Quote the line, and don't add anything that isn't in the notes.\" That catches the extra sentence it likes to slip in."
+      },
       {
         "date": "2026-12-07",
         "topic": "Give it your own notes (RAG basics)",
