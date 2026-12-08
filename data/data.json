@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-08T00:14:48.831Z",
+  "syncedAt": "2026-12-08T22:55:09.517Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-09",
+        "topic": "Break it into labelled sections (chunking)",
+        "bigIdea": "When your notes are long, the AI can skim past the useful bit or mix two parts together. Break them into short sections with clear headings, then tell it which heading to use. It's like labelling the bays in a warehouse so a picker goes straight to the right shelf instead of walking the whole floor.",
+        "useCase": "Split your IdenGap notes under headings like \"Voice\", \"Offer\" and \"Audience\". Then say: \"Only use the section headed Audience. Write 3 post hooks from it. If it isn't there, say so.\" It stays on the part you meant, instead of pulling lines from everywhere.",
+        "proTip": "Keep each section to one idea, and name the heading in your prompt. If the answer still drifts, the section is probably too big, so split it again."
+      },
       {
         "date": "2026-12-08",
         "topic": "Make it show its source (citations)",
