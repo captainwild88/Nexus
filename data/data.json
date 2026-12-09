@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-08T22:55:09.517Z",
+  "syncedAt": "2026-12-09T22:59:33.659Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-10",
+        "topic": "How the AI finds the right bit (embeddings)",
+        "bigIdea": "When a tool searches your notes, it doesn't match exact words. It turns each section into a \"meaning fingerprint\" and picks the ones closest to your question. It's like a picker who knows \"pallet jack\" and \"forklift trolley\" are the same kind of gear, even though the labels differ.",
+        "useCase": "Ask a notes tool: \"What did I say about handling kids' meltdowns?\" It can find your section on \"staying calm when they lose it\", even if you never used the word \"meltdown\".",
+        "proTip": "Use the words you'd naturally use in the question and in your headings. Clear, plain headings give the search better fingerprints to match."
+      },
       {
         "date": "2026-12-09",
         "topic": "Break it into labelled sections (chunking)",
