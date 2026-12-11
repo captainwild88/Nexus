@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-09T22:59:33.659Z",
+  "syncedAt": "2026-12-11T05:06:58.067Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-11",
+        "topic": "Putting it together (the RAG loop)",
+        "bigIdea": "Over the last few days you've seen the pieces: your own notes, sections, meaning fingerprints, and quoting the source. Together they make a loop: find the right section, hand it to the AI, then answer only from it. It's like a picker who reads the pick sheet, walks to the right bay, checks the label on the box, then loads the truck.",
+        "useCase": "Take your IdenGap notes under clear headings. Ask: \"Find the section that fits this question, quote the line you used, then answer in 3 short sentences. If nothing fits, say so.\" You've just run the whole loop by hand, with no code.",
+        "proTip": "When an answer looks wrong, check which step failed: wrong section found, or right section ignored. Fix that one step, not the whole prompt."
+      },
       {
         "date": "2026-12-10",
         "topic": "How the AI finds the right bit (embeddings)",
