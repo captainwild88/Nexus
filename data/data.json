@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-11T05:06:58.067Z",
+  "syncedAt": "2026-12-11T22:44:16.067Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-12",
+        "topic": "What an AI agent is",
+        "bigIdea": "So far the AI answers one question at a time. An agent is an AI that can plan a few steps, use tools (search, read a file, send a draft), check its own result, and keep going until the job is done. It's like the difference between a picker who only answers \"where's this item?\" and one who gets the order, walks the floor, picks it, checks the label and loads the truck.",
+        "useCase": "Instead of asking \"write me a post\", give the goal: \"Read my IdenGap notes, pick the best idea for a post about starting tasks, write a draft in my voice, then check it against my voice rules and fix anything off.\" That's a small agent loop: plan, act, check, fix.",
+        "proTip": "Give an agent a clear goal, a clear finish line, and a limit on what it can touch. Start with it drafting only, and you approve anything that goes out."
+      },
       {
         "date": "2026-12-11",
         "topic": "Putting it together (the RAG loop)",
