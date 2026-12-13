@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-11T22:44:16.067Z",
+  "syncedAt": "2026-12-13T05:00:26.487Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-13",
+        "topic": "Week 3 recap quiz (yes/no)",
+        "bigIdea": "Week 3 covered giving the AI your own notes (RAG), citations, chunking, embeddings, the RAG loop and agents.\n1. RAG means the AI first looks up the right sections from your own documents, then answers from them. Yes or no?\n2. Asking the AI to show the exact line it used (a citation) makes its answer easier to check. Yes or no?\n3. Chunking means pasting your whole document in as one huge block so nothing gets split. Yes or no?\n4. Embeddings turn each section into a \"meaning fingerprint\", so search can find sections close in meaning, not just exact words. Yes or no?\n5. An agent is an AI that can plan steps, use tools, check its own result and keep going until the job is done. Yes or no?",
+        "useCase": "Answer yes or no to all 5, then I'll score it and go over any you miss.",
+        "proTip": "If you can say why each answer is yes or no in your own words, you've got it. If not, that's the one to revisit."
+      },
       {
         "date": "2026-12-12",
         "topic": "What an AI agent is",
