@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-13T05:00:26.487Z",
+  "syncedAt": "2026-12-14T09:18:21.009Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-14",
+        "topic": "Prompting vs fine-tuning",
+        "bigIdea": "Prompting is giving the AI instructions and examples each time. Fine-tuning is retraining it on hundreds or thousands of your own examples, so the style is built in. It's like the difference between briefing a casual hire every morning and sending someone through a full training course. The briefing is quick and cheap. The course takes time and money, and you only do it when the same job happens thousands of times.",
+        "useCase": "For IdenGap, you don't need fine-tuning to write in your voice. A good prompt with your Voice DNA and two or three sample posts gets you most of the way. Fine-tuning only makes sense later, if you were producing posts at big volume and the prompt approach kept missing your tone.",
+        "proTip": "Try in this order: better prompt, then examples, then your own notes (RAG), then fine-tuning last. Most problems get fixed in the first three steps. Also, fine-tuning teaches style and habits, not fresh facts. For facts, use your notes."
+      },
       {
         "date": "2026-12-13",
         "topic": "Week 3 recap quiz (yes/no)",
