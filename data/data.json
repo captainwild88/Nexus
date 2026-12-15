@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-14T09:18:21.009Z",
+  "syncedAt": "2026-12-15T07:15:08.467Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-15",
+        "topic": "Automated workflows (fixed steps vs an agent)",
+        "bigIdea": "An automated workflow is a set of steps you decide in advance, where the AI does one job at each step. It's like a pick sheet: scan, check, label, load, the same order every time. An agent decides its own steps. A workflow is more predictable, and most useful business automation is really just a good workflow.",
+        "useCase": "For IdenGap, a simple workflow: 1) take one rough idea from your notes, 2) AI drafts a post using your Voice DNA, 3) AI checks it against your voice rules, 4) you read it and approve. Same four steps every time, with you as the final check.",
+        "proTip": "Start with a workflow, not an agent. If you can write the steps on paper, it's a workflow. Only reach for an agent when the steps change each time. Keep a human approval step before anything goes out."
+      },
       {
         "date": "2026-12-14",
         "topic": "Prompting vs fine-tuning",
