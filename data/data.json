@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-15T07:15:08.467Z",
+  "syncedAt": "2026-12-16T03:23:40.231Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-16",
+        "topic": "Multi-modal AI (text, images and more)",
+        "bigIdea": "Multi-modal means the AI can work with more than words: photos, screenshots, PDFs, audio. It's like a picker who can read the label, see the damaged box and hear the scanner beep, instead of only reading the pick sheet. You show it the thing itself, and it reads or describes what's in it.",
+        "useCase": "Take a screenshot of a competitor's coaching post, or a photo of your handwritten goals, and ask: \"Read this and list the main points in plain words. Then tell me what's missing.\" No retyping needed.",
+        "proTip": "Tell it what to look for, not just \"what is this?\". Say \"check the date and the price on this invoice.\" Also, it can misread small or blurry text, so check any numbers it pulls out."
+      },
       {
         "date": "2026-12-15",
         "topic": "Automated workflows (fixed steps vs an agent)",
