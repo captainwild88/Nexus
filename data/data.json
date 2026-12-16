@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-16T03:23:40.231Z",
+  "syncedAt": "2026-12-16T22:33:20.505Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-17",
+        "topic": "AI in real businesses (industry use cases)",
+        "bigIdea": "Most businesses don't use AI for anything flashy. They use it on the boring, repeated jobs: sorting, summarising, drafting and checking. It's like a good warehouse: the wins come from fixing the small steps done a thousand times a day, not from one big robot. Find the repeated task, and that's where AI pays off.",
+        "useCase": "In dispatch and warehousing, AI can read messy delivery notes or emails and pull out the order number, items and date into a clean list. For IdenGap, it can take your rough notes from a client chat and turn them into a tidy summary with next steps. Same idea: repeated task, clear steps, you check the result.",
+        "proTip": "Ask \"What do I do over and over that follows the same steps?\" Pick one, and write the steps on paper before you touch any tool. If you can describe it simply, AI can probably help. Keep yourself as the final check."
+      },
       {
         "date": "2026-12-16",
         "topic": "Multi-modal AI (text, images and more)",
