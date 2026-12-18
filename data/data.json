@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-16T22:33:20.505Z",
+  "syncedAt": "2026-12-18T00:05:58.482Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-18",
+        "topic": "Which tool for which job (prompt, RAG, fine-tune or agent)",
+        "bigIdea": "You've now seen four ways to get more out of AI. It's like a toolbox: a screwdriver, a tape measure, a drill and a helper who works while you're out. Each one fits a different job, and most problems only need the screwdriver. Prompting is the screwdriver, RAG is the tape measure (checks your own facts), fine-tuning is the drill (changes how it behaves for good), and an agent is the helper (does several steps for you).",
+        "useCase": "Say you want AI to help with IdenGap posts. Start with a good prompt and your voice notes pasted in. If it keeps missing facts from your own material, add RAG so it looks them up. Only think about fine-tuning if the style is still off after that, and only think about an agent once you want it to draft, check and file posts without you.",
+        "proTip": "Go in order: prompt, then RAG, then fine-tune, then agent. Move to the next one only when the one before has clearly failed. It saves time and money, and it fits how you work: start small, finish the simple thing, then build on it."
+      },
       {
         "date": "2026-12-17",
         "topic": "AI in real businesses (industry use cases)",
