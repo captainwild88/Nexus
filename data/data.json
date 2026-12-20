@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-18T22:34:57.887Z",
+  "syncedAt": "2026-12-20T00:21:02.303Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-20",
+        "topic": "Week 4 recap quiz (yes/no)",
+        "bigIdea": "Week 4 covered prompting vs fine-tuning, automated workflows, multi-modal AI, AI in real businesses, which tool for which job, and checking the AI's work.\n\nFine-tuning means retraining the AI on hundreds or thousands of your own examples, so the style is built in. Yes or no?\n\nAn automated workflow decides its own steps each time, while an agent follows steps you set in advance. Yes or no?\n\nMulti-modal AI can work with photos, screenshots, PDFs and audio, not just typed text. Yes or no?\n\nWhen choosing a tool, the best order is to start with an agent, then fine-tuning, and only use a prompt if those fail. Yes or no?\n\nIf an AI draft sounds finished and confident, you can skip checking it against your list. Yes or no?",
+        "useCase": "Answer yes or no to all 5, then I'll score it and go over any you miss.",
+        "proTip": "If you can say why each answer is yes or no in your own words, you've got it. If not, that's the one to revisit."
+      },
       {
         "date": "2026-12-19",
         "topic": "Checking the AI's work (evaluating output)",
