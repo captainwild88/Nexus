@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-20T00:21:02.303Z",
+  "syncedAt": "2026-12-21T00:04:52.116Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-21",
+        "topic": "One job, several prompts (prompt chaining)",
+        "bigIdea": "A prompt chain splits one job into small prompts, and the answer from one becomes the input to the next. It's like a packing line: one person picks, the next checks, the next labels. Each station does one clear job, so a mistake is easier to spot than if one person did the whole order in their head.",
+        "useCase": "For an IdenGap post, don't ask for the finished post in one go. First prompt: \"From these notes, list the one idea worth posting.\" Second: \"Turn that idea into a short draft in my voice.\" Third: \"Check the draft against my voice rules and list anything that fails.\" Then you read the last result and approve it.",
+        "proTip": "Give each step one job. If a step goes wrong, fix that step only. Don't restart the whole chain."
+      },
       {
         "date": "2026-12-20",
         "topic": "Week 4 recap quiz (yes/no)",
