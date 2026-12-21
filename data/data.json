@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-21T00:04:52.116Z",
+  "syncedAt": "2026-12-21T23:23:47.969Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-22",
+        "topic": "Save the prompt, change the blanks (prompt templates)",
+        "bigIdea": "A prompt template is a prompt you write once, with gaps you fill in each time you use it. It's like a blank pick sheet: the layout stays the same every day, and you only write in today's order. Once a prompt works well, you save it instead of writing it again from scratch.",
+        "useCase": "Say yesterday's three-step chain for IdenGap posts worked well. Save it as a template: \"From these notes, list the one idea worth posting. Notes: [paste notes]. Then turn that idea into a short draft in my voice. Voice rules: [paste Voice DNA].\" Next time, you paste it in, fill the two gaps, and you get the same quality without retyping the instructions.",
+        "proTip": "Put every gap in square brackets, like [paste notes] or [topic], so you can see at a glance what to fill in. Keep your templates in one note on your phone, named by the job, like \"IdenGap post chain\". If you use a prompt twice, it's worth saving."
+      },
       {
         "date": "2026-12-21",
         "topic": "One job, several prompts (prompt chaining)",
