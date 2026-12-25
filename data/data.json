@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-24T01:03:41.787Z",
+  "syncedAt": "2026-12-25T02:03:20.753Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-25",
+        "topic": "Pause the chain for your yes (approval gates)",
+        "bigIdea": "A chain can run from one step to the next on its own, but some steps shouldn't move on until you've looked. An approval gate is a pause you put in on purpose. It's like a supervisor signing the pallet before it leaves the dock: if the pick is wrong, you stop it there, before it gets packed and labelled. Without that pause, a weak idea gets drafted and checked as if it were already good.",
+        "useCase": "In the IdenGap post chain, put a gate after step 1:\n\nStep 1. From the notes below, list the one idea worth posting. Then stop and wait.\nDo not write the draft until I say yes.\n\nNOTES:\n\"\"\"\n[paste notes]\n\"\"\"\n\nRead the IDEA. If it's right, say yes and let step 2 draft it. If it's off, fix the idea first. You don't want a good draft built on the wrong idea.",
+        "proTip": "Put the gate after the step that's hardest to undo. For posts, that's usually the idea, not the wording. Say \"stop and wait\" in the step itself, or the chain will keep going."
+      },
       {
         "date": "2026-12-24",
         "topic": "Name the handoff between steps (passing results along a chain)",
