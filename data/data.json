@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-26T01:58:05.541Z",
+  "syncedAt": "2026-12-26T23:18:07.231Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-27",
+        "topic": "Week 5 recap quiz (yes/no)",
+        "bigIdea": "Week 5 covered prompt chaining, prompt templates, delimiters, named handoffs, approval gates, and sending a step back when you say no.\n\nA prompt chain splits one job into small prompts, and the answer from one becomes the input to the next. Yes or no?\n\nA prompt template is a new prompt you rewrite from scratch each time you use it. Yes or no?\n\nA delimiter is a fence around pasted notes, so the AI treats that part as material, not as new instructions. Yes or no?\n\nIf you say \"now write the post\", the next step always knows which earlier answer to use, so naming the handoff is unnecessary. Yes or no?\n\nWhen you say no at an approval gate, \"start over\" is better than naming which step to redo and what to change. Yes or no?",
+        "useCase": "Answer yes or no to all 5, then I'll score it and go over any you miss.",
+        "proTip": "If you can say why each answer is yes or no in your own words, you've got it. If not, that's the one to revisit."
+      },
       {
         "date": "2026-12-26",
         "topic": "When you say no at the gate (sending a step back)",
