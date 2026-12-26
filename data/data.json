@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-25T02:03:20.753Z",
+  "syncedAt": "2026-12-26T01:58:05.541Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-26",
+        "topic": "When you say no at the gate (sending a step back)",
+        "bigIdea": "An approval gate only helps if \"no\" has a clear next move. If you just say \"that's wrong\", the chain may rewrite everything, including parts you already liked. Tell it which named step to redo, and what to change, then have it stop at the gate again. It's like sending one carton back to the picker, not unpacking the whole pallet.",
+        "useCase": "Say the IDEA from step 1 of the IdenGap post chain is too broad. Reply like this:\n\nNo. Redo step 1 only.\nMake the IDEA one specific moment, not a general tip.\nKeep the NOTES as they are.\nThen stop and wait for my yes again.\n\nDon't say \"start over\". Point at the step and the fix. Once the new IDEA is right, say yes and let step 2 draft it.",
+        "proTip": "A no should name three things: which step, what to change, and that it must wait again. If you only say \"try again\", it guesses, and the gate stops protecting the chain."
+      },
       {
         "date": "2026-12-25",
         "topic": "Pause the chain for your yes (approval gates)",
