@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-26T23:18:07.231Z",
+  "syncedAt": "2026-12-28T01:53:07.470Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-28",
+        "topic": "Let a step look it up (giving a chain a tool)",
+        "bigIdea": "Last week the chain passed answers from one step to the next. That works when the answer is already in your notes. When a step needs a fact that isn't there, it can still write something confident and wrong. A tool is a way for that step to look the fact up, like a search or opening a file, instead of guessing. It's like a picker who radios the office for the stock count, rather than writing a number on the sheet from memory.",
+        "useCase": "In the IdenGap post chain, step 1 picks the idea from your notes. If a later step needs something outside those notes, don't let it fill the gap. Say:\n\nStep 2. Draft the post from the IDEA below.\nIf you need a fact that is not in the NOTES, look it up with a tool.\nIf you can't look it up, write \"can't confirm\" and stop.\nDo not invent the missing fact.\n\nIDEA:\n\"\"\"\n[paste the idea from step 1]\n\"\"\"\n\nThen check any looked-up fact before you say yes at the gate.",
+        "proTip": "Tell the step what to do when the tool finds nothing: say so and stop. A tool only helps if \"not found\" is allowed. If the step has to always hand back a finished draft, it will guess."
+      },
       {
         "date": "2026-12-27",
         "topic": "Week 5 recap quiz (yes/no)",
