@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-28T01:53:07.470Z",
+  "syncedAt": "2026-12-29T03:23:38.377Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-29",
+        "topic": "Check the lookup before the next step uses it",
+        "bigIdea": "Yesterday a step could look a fact up instead of guessing. A lookup can still be the wrong page, an old number, or a result that doesn't answer the question. If the next step drafts straight from it, the mistake gets written in as if someone had checked it. Keep the lookup as its own result, read it, then let the next step use it. It's like the office radioing back a stock count: you still glance at the sheet before the picker writes it on the order.",
+        "useCase": "In the IdenGap post chain, after a step looks something up, stop before the draft:\n\nStep 2. Look up the missing fact. Put what you found under LOOKUP. Then stop and wait.\nDo not draft the post yet.\n\nLOOKUP:\n\"\"\"\n[what the tool found, or \"can't confirm\"]\n\"\"\"\n\nRead LOOKUP. If it's the right fact, say yes and let the next step draft from it. If it's wrong, old, or empty, don't let the draft use it.",
+        "proTip": "Ask the step to show where the lookup came from, like the page or file name. A fact with no source is still a guess, even if a tool was involved."
+      },
       {
         "date": "2026-12-28",
         "topic": "Let a step look it up (giving a chain a tool)",
