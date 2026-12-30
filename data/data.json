@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-29T03:23:38.377Z",
+  "syncedAt": "2026-12-30T01:05:07.054Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-30",
+        "topic": "Send the source along with the lookup",
+        "bigIdea": "Yesterday you checked the lookup before the next step used it, and asked it to show where the fact came from. That source is easy to lose. If the next step only gets the fact, the draft can keep the number and drop the page it came from, and later you can't tell a checked fact from a guess. Pass the fact and its source together, as one named block. It's like sending the stock count with the shelf label still on the sheet, so the next station can see which bay it came from.",
+        "useCase": "After you say yes to LOOKUP, hand both pieces to the draft step:\n\nStep 3. Draft the post from the IDEA and the LOOKUP below.\nUse only the fact in LOOKUP. Keep its source with it.\nIf LOOKUP says \"can't confirm\", leave that fact out.\n\nIDEA:\n\"\"\"\n[paste the idea from step 1]\n\"\"\"\n\nLOOKUP:\n\"\"\"\nFact: [the checked fact]\nSource: [page or file name]\n\"\"\"\n\nIf the draft uses the fact but drops the source, send that step back and ask it to put the source back.",
+        "proTip": "Write \"Fact:\" and \"Source:\" on separate lines inside LOOKUP. If the source line is blank, treat the fact as unchecked, even if it sounds right."
+      },
       {
         "date": "2026-12-29",
         "topic": "Check the lookup before the next step uses it",
