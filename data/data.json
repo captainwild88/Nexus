@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-30T01:05:07.054Z",
+  "syncedAt": "2026-12-30T22:37:27.260Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2026-12-31",
+        "topic": "Ask the lookup one narrow question",
+        "bigIdea": "Yesterday you passed the checked fact and its source on together, as one named block. That only helps if the lookup came back with one clear fact. If you tell a step to \"look it up\", it can bring back a whole page, and the next step has to guess which bit matters. A wrong bit can slip through even with a source attached. Ask one narrow question, and ask for one short answer. It's like asking the office \"how many of this item are in bay 3?\" instead of \"what's in the warehouse?\"",
+        "useCase": "In the IdenGap post chain, before the lookup step runs, give it one question:\n\nStep 2. Look up the answer to this one question only.\nQuestion: [one specific fact you need, e.g. the date or the name]\nPut one short answer under LOOKUP, with its source.\nIf you can't find that exact fact, write \"can't confirm\" and stop.\nDo not bring back the whole page.\n\nLOOKUP:\n\"\"\"\nFact: [one short answer, or \"can't confirm\"]\nSource: [page or file name]\n\"\"\"\n\nThen check that short answer before the draft step uses it.",
+        "proTip": "If LOOKUP comes back longer than a couple of lines, the question was too wide. Narrow it and look again before the draft uses it."
+      },
       {
         "date": "2026-12-30",
         "topic": "Send the source along with the lookup",
