@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2026-12-30T22:37:27.260Z",
+  "syncedAt": "2027-01-01T01:06:02.341Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2027-01-01",
+        "topic": "Check that the answer matches the question",
+        "bigIdea": "Yesterday you asked the lookup one narrow question and asked for one short answer. A short answer can still be the wrong answer. The lookup might come back with a related fact, a nearby date, or a name from the same page, and it can look tidy because it is short and has a source. Before the draft uses it, check that the answer is to the question you asked, not a neighbour of it. It's like asking \"how many of this item are in bay 3?\" and getting back the count from bay 4. The number is real, and the shelf label is real, but it isn't the bay you asked about.",
+        "useCase": "After LOOKUP comes back, put the question next to the answer before you say yes:\n\nQuestion asked: [the one narrow question]\nLOOKUP:\n\"\"\"\nFact: [the short answer]\nSource: [page or file name]\n\"\"\"\n\nDoes this fact answer that exact question?\nIf yes, let the draft use it.\nIf it answers a different question, or only part of it, don't use it. Narrow the lookup and ask again.",
+        "proTip": "Read the question first, then the fact. If you read the fact first, a confident short answer can make you forget what you asked."
+      },
       {
         "date": "2026-12-31",
         "topic": "Ask the lookup one narrow question",
