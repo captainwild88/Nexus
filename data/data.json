@@ -2,7 +2,7 @@
   "version": 1,
   "source": "notion",
   "notionConnected": true,
-  "syncedAt": "2027-01-01T01:06:02.341Z",
+  "syncedAt": "2027-01-01T23:07:13.106Z",
   "todos": {
     "title": "To-Dos",
     "todo": [
@@ -48,6 +48,13 @@
   "learning": {
     "found": true,
     "lessons": [
+      {
+        "date": "2027-01-02",
+        "topic": "Keep the checked fact as it stands",
+        "bigIdea": "Yesterday you checked that the lookup answered the exact question you asked. That check only holds if the draft keeps that fact as it stands. A draft step likes to tidy things up. It can round a number, soften a date, or add a small detail that was never in LOOKUP. The post then looks finished, but the fact is no longer the one you checked. Tell the draft to keep the checked fact as it stands, and to keep its source with it. It's like copying a counted number from the checked sheet onto the order. If someone writes \"about a dozen\" instead of 12, it isn't the count you signed off.",
+        "useCase": "When you say yes to LOOKUP, tell the draft step:\n\nStep 3. Draft the post from the IDEA and the LOOKUP below.\nKeep the fact in LOOKUP as it stands. The sentence around it can be in my voice, but do not round the number, change the name or date, or add a detail that isn't there.\nKeep its source with it.\nIf LOOKUP says \"can't confirm\", leave that fact out.\n\nIDEA:\n\"\"\"\n[paste the idea from step 1]\n\"\"\"\n\nLOOKUP:\n\"\"\"\nFact: [the checked fact]\nSource: [page or file name]\n\"\"\"\n\nThen read the draft and compare the fact in it with LOOKUP. If the number, name, or date changed, send that step back.",
+        "proTip": "Check the fact in the draft against LOOKUP, not against memory. If the number, name, or date doesn't match, the draft changed it."
+      },
       {
         "date": "2027-01-01",
         "topic": "Check that the answer matches the question",
